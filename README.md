@@ -1,20 +1,20 @@
 # Todo List (`todo-react`)
 
-An interactive **Todo List** web application built with **React**, **Vite**, **Bootstrap**, and **React-Bootstrap**, allowing users to add, edit, and delete tasks in a clean interface[span_3](start_span)[span_3](end_span)[span_4](start_span)[span_4](end_span)[span_5](start_span)[span_5](end_span)[span_6](start_span)[span_6](end_span)[span_7](start_span)[span_7](end_span).
+An interactive **Todo List** web application built with **React**, **Vite**, **Bootstrap**, and **React-Bootstrap**, allowing users to add, edit, and delete tasks in a clean interface.
 
 ## Features
 
-- **Add Tasks:** Enter a task in the input field and add it to the list[span_8](start_span)[span_8](end_span)[span_9](start_span)[span_9](end_span).
-- **Edit Tasks:** Update existing items in the list[span_10](start_span)[span_10](end_span)[span_11](start_span)[span_11](end_span).
-- **Delete Tasks:** Remove completed or unwanted items from the list[span_12](start_span)[span_12](end_span)[span_13](start_span)[span_13](end_span).
-- **Bootstrap UI:** Uses `Container`, `Row`, `Col`, `Button`, `InputGroup`, `FormControl`, and `ListGroup` from `react-bootstrap` along with `bootstrap/dist/css/bootstrap.min.css`[span_14](start_span)[span_14](end_span)[span_15](start_span)[span_15](end_span)[span_16](start_span)[span_16](end_span).
+- **Add Tasks:** Enter a task in the input field and add it to the list.
+- **Edit Tasks:** Update existing items in the list.
+- **Delete Tasks:** Remove completed or unwanted items from the list.
+- **Bootstrap UI:** Uses `Container`, `Row`, `Col`, `Button`, `InputGroup`, `FormControl`, and `ListGroup` from `react-bootstrap` along with `bootstrap/dist/css/bootstrap.min.css`.
 
 ## Tech Stack
 
-- **React** (`^19.3.1`)[span_17](start_span)[span_17](end_span)
-- **Vite** (`^8.4.0`)[span_18](start_span)[span_18](end_span)
-- **Bootstrap** (`^5.3.9`) & **React-Bootstrap** (`^2.10.10`)[span_19](start_span)[span_19](end_span)
-- **JavaScript (JSX)**[span_20](start_span)[span_20](end_span)[span_21](start_span)[span_21](end_span)
+- **React** (`^19.3.1`)
+- **Vite** (`^8.4.0`)
+- **Bootstrap** (`^5.3.9`) & **React-Bootstrap** (`^2.10.10`)
+- **JavaScript (JSX)**
 
 ## Project Structure
 
@@ -30,7 +30,7 @@ todo-react/
 ├── index.html
 ├── package.json
 └── vite.config.js
-```[span_22](start_span)[span_22](end_span)[span_23](start_span)[span_23](end_span)[span_24](start_span)[span_24](end_span)
+
 
 ## Getting Started
 
